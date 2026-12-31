@@ -1,0 +1,8 @@
+skenario,top5_tetap,top10_tetap,spearman,kandidat
+Dasar,5,10,1.0,679
+1. Tahun 2024 tidak tersedia,2,6,0.799,651
+2. Satu nilai ekspor naik 100%,5,10,1.0,679
+3. Tanpa indikator nilai,1,1,0.77,679
+3. Tanpa indikator pertumbuhan,3,8,0.899,679
+3. Tanpa indikator konsistensi,3,8,0.899,679
+3. Tanpa indikator kelengkapan,5,10,0.999,679

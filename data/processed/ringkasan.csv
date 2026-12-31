@@ -1,0 +1,41 @@
+partner,year,trade_flow,trade_value
+China,2021,Export,53764667000.0
+China,2021,Import,56211015000.0
+China,2022,Export,65924121000.0
+China,2022,Import,67723704000.0
+China,2023,Export,64938692000.0
+China,2023,Import,62880875000.0
+China,2024,Export,62439028000.0
+China,2024,Import,72729128000.0
+India,2021,Export,13341990000.0
+India,2021,Import,7658538000.0
+India,2022,Export,23378838000.0
+India,2022,Import,9329524000.0
+India,2023,Export,20290560000.0
+India,2023,Import,6673244000.0
+India,2024,Export,20335672000.0
+India,2024,Import,5664373000.0
+Japan,2021,Export,17868282000.0
+Japan,2021,Import,14256255000.0
+Japan,2022,Export,24845356000.0
+Japan,2022,Import,17176657000.0
+Japan,2023,Export,20789564000.0
+Japan,2023,Import,16516570000.0
+Japan,2024,Export,20705781000.0
+Japan,2024,Import,14964910000.0
+South Korea,2021,Export,8980877000.0
+South Korea,2021,Import,9426808000.0
+South Korea,2022,Export,12813689000.0
+South Korea,2022,Import,11718177000.0
+South Korea,2023,Export,10301827000.0
+South Korea,2023,Import,10525781000.0
+South Korea,2024,Export,10755261000.0
+South Korea,2024,Import,9339105000.0
+United States,2021,Export,25834944000.0
+United States,2021,Import,11305730000.0
+United States,2022,Export,28239122000.0
+United States,2022,Import,11681577000.0
+United States,2023,Export,23287661000.0
+United States,2023,Import,11325835000.0
+United States,2024,Export,26364774000.0
+United States,2024,Import,11999657000.0
