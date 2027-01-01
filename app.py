@@ -57,19 +57,24 @@ with tabs[0]:
     tot = r.groupby(["year", "trade_flow"]).trade_value.sum().unstack()
     ex, im = tot.loc[year, "Export"], tot.loc[year, "Import"]
     prev = year - 1 if year - 1 in tot.index else None
+
+
     c = st.columns(3)
     c[0].metric("Ekspor", usd(ex), f"{ex / tot.loc[prev, 'Export'] - 1:+.1%}" if prev else None)
-    c[1].metric("Impor", usd(im), f"{im / tot.loc[prev, 'Import'] - 1:+.1%}" if prev else None,
-                delta_color="off")
+    c[1].metric("Impor", usd(im), f"{im / tot.loc[prev, 'Import'] - 1:+.1%}" if prev else None, delta_color="off")
     c[2].metric("Neraca", usd(ex - im))
+
     by = r[r.year == year].pivot_table(index="partner", columns="trade_flow", values="trade_value")
     bal = by.Export - by.Import
     st.markdown(f"**Surplus terbesar:** {bal.idxmax()} ({usd(bal.max())}). "
                 f"**Neraca terendah:** {bal.idxmin()} ({usd(bal.min())}).")
+    
     left, right = st.columns(2)
     long = tot.reset_index().melt("year", value_name="USD", var_name="Arus")
+
     left.plotly_chart(px.bar(long, x="year", y="USD", color="Arus", barmode="group",
                              title="Ekspor vs impor per tahun"), width="stretch")
+    
     right.plotly_chart(px.bar(r[r.year == year], x="partner", y="trade_value", color="trade_flow",
                               barmode="group", title=f"Per negara, {year}",
                               labels={"trade_value": "USD", "trade_flow": "Arus"}), width="stretch")
@@ -77,32 +82,37 @@ with tabs[0]:
 with tabs[1]:
     ex = d.hs[(d.hs.trade_flow == "Export") & d.hs.partner.isin(sel)]
     order = ex.groupby("hs_code").trade_value.sum().sort_values(ascending=False).index.tolist()
-    codes = st.multiselect("Produk (diurutkan dari nilai terbesar)", order, default=order[:5],
-                           format_func=label)
+
+    codes = st.multiselect("Produk (diurutkan dari nilai terbesar)", order, default=order[:5],format_func=label)
+    
     if codes:
         s = ex[ex.hs_code.isin(codes)]
         a = s.groupby(["year", "hs_code"], as_index=False).trade_value.sum(min_count=1)
+
         st.plotly_chart(px.line(a, x="year", y="trade_value", color="hs_code", markers=True,
                                 title="Tren ekspor per produk", labels={"trade_value": "USD"}),
                         width="stretch")
+        
         b = s.groupby(["year", "partner"], as_index=False).trade_value.sum(min_count=1)
+
         st.plotly_chart(px.line(b, x="year", y="trade_value", color="partner", markers=True,
                                 title="Tren ekspor produk terpilih per negara",
                                 labels={"trade_value": "USD"}), width="stretch")
 
 with tabs[2]:
     w = config.WEIGHTS
+
     st.markdown("**Skor** = " + " + ".join(f"{v:.0%} {k}" for k, v in w.items()) +
                 f". Kandidat: ekspor tahun terakhir ≥ {usd(config.MIN_VALUE_USD)} dan data ≥ "
                 f"{config.MIN_COMPLETENESS:.0%}. Nilai, pertumbuhan, konsistensi dinilai sebagai persentil.")
+    
     st.plotly_chart(px.scatter(view, x="cagr", y="nilai_terakhir", color="skor", size="konsistensi",
                                log_y=True, hover_data=["partner", "hs_code", "peringkat"],
                                range_x=[-0.5, 2], title="Nilai vs pertumbuhan (CAGR > 200% di luar grafik)",
-                               labels={"nilai_terakhir": "Nilai ekspor (USD)", "cagr": "CAGR"}),
-                    width="stretch")
+                               labels={"nilai_terakhir": "Nilai ekspor (USD)", "cagr": "CAGR"}),width="stretch")
+    
     st.dataframe(view[["peringkat", "partner", "hs_code", "produk", "skor", "nilai_terakhir", "cagr",
-                       "konsistensi", "kelengkapan", "pangsa_pasar", "keyakinan"]],
-                 hide_index=True, width="stretch")
+                       "konsistensi", "kelengkapan", "pangsa_pasar", "keyakinan"]],hide_index=True, width="stretch")
 
 with tabs[3]:
     ml = meta["ml"]
@@ -110,13 +120,14 @@ with tabs[3]:
                 f"k = {ml['k']} (silhouette {ml['silhouette']:.2f}); stabilitas bootstrap ARI "
                 f"{ml['ari_bootstrap']:.2f}. Silhouette ini menunjukkan pemisahan yang **lemah**: "
                 "gunakan cluster sebagai gambaran tipe pasar, bukan batas tegas.")
+    
     st.plotly_chart(px.scatter(view, x="cagr", y="nilai_rata2", color="nama_cluster", log_y=True,
                                range_x=[-0.5, 2], hover_data=["partner", "hs_code"],
-                               labels={"nilai_rata2": "Rata-rata ekspor 2 tahun (USD)", "cagr": "CAGR"}),
-                    width="stretch")
+                               labels={"nilai_rata2": "Rata-rata ekspor 2 tahun (USD)", "cagr": "CAGR"}),width="stretch")
+    
     st.dataframe(profil, hide_index=True, width="stretch")
-    st.plotly_chart(px.line(kdf, x="k", y="silhouette", markers=True, title="Pemilihan jumlah cluster"),
-                    width="stretch")
+    
+    st.plotly_chart(px.line(kdf, x="k", y="silhouette", markers=True, title="Pemilihan jumlah cluster"),width="stretch")
 
 with tabs[4]:
     n = st.slider("Jumlah rekomendasi", 5, 20, 5)

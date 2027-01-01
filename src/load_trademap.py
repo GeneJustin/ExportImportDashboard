@@ -1,10 +1,3 @@
-"""ETL file Trade Map (.xls) yang disediakan -> tabel trade_data & market_data.
-
-Susunan 12 kolom nilai (ribu USD), masing-masing 4 tahun 2021-2024:
-  blok 1: perdagangan Indonesia <-> partner
-  blok 2: ekspor  -> impor partner dari dunia | impor -> ekspor partner ke dunia
-  blok 3: ekspor/impor Indonesia ke/dari dunia
-"""
 import re
 from datetime import datetime, timezone
 

@@ -1,41 +1,41 @@
 {
-  "sumber": "Trade Map (file disediakan peserta)",
+  "sumber": "UN Comtrade API",
   "tahun": [
+    2020,
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025
   ],
-  "jumlah_baris": 49080,
-  "jumlah_hs": 1227,
+  "jumlah_baris": 2190,
+  "jumlah_hs": 40,
   "baris_kosong": 0,
-  "kandidat": 679,
-  "dibuat": "2026-12-31T10:54:03+00:00",
+  "kandidat": 147,
+  "dibuat": "2027-01-01T18:39:50+00:00",
   "ml": {
-    "k": 3,
-    "silhouette": 0.29180926738894586,
-    "ari_bootstrap": 0.7585919801450466,
+    "k": 5,
+    "silhouette": 0.28940057473189695,
+    "ari_bootstrap": 0.7218417559005955,
     "fitur": [
       "log_nilai",
       "cagr",
       "konsistensi",
-      "volatilitas",
-      "pangsa_pasar",
-      "cagr_permintaan"
+      "volatilitas"
     ],
-    "n": 679
+    "n": 147
   },
   "skenario2": {
-    "partner": "United States",
-    "hs_code": "4803",
-    "tahun": 2024,
-    "nilai_awal": 151985000.0,
+    "partner": "China",
+    "hs_code": "4702",
+    "tahun": 2025,
+    "nilai_awal": 991147506.02,
     "peringkat_awal": 15,
-    "skor_awal": 87.37113402061856,
-    "peringkat_baru": 12,
-    "skor_baru": 90.07363770250369,
-    "sweep_diuji": 674,
-    "sweep_masuk_top5": 7,
-    "produk": "Toilet or facial tissue stock, towel or napkin stock and similar paper for household or sanitary ..."
+    "skor_awal": 78.02721088435375,
+    "peringkat_baru": 7,
+    "skor_baru": 89.62585034013605,
+    "sweep_diuji": 142,
+    "sweep_masuk_top5": 0,
+    "produk": "Chemical wood pulp, dissolving grades"
   }
 }

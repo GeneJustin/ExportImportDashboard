@@ -1,4 +1,3 @@
-"""Skor potensi ekspor, clustering, dan uji konsistensi."""
 import numpy as np
 import pandas as pd
 from sklearn.cluster import KMeans
@@ -9,14 +8,11 @@ from . import config
 
 KEY = ["partner", "hs_code"]
 
-
 def export_panel(trade: pd.DataFrame) -> pd.DataFrame:
-    """Matriks (partner, hs) x tahun berisi nilai ekspor USD; NaN = tidak ada data."""
     ex = trade[trade.trade_flow == "Export"]
     panel = ex.pivot_table(index=KEY, columns="year", values="trade_value",
                            aggfunc=lambda s: s.sum(min_count=1), dropna=False)
     return panel.dropna(how="all").sort_index(axis=1)
-
 
 def features(panel: pd.DataFrame) -> pd.DataFrame:
     years = list(panel.columns)
@@ -62,7 +58,6 @@ def score_features(f: pd.DataFrame, weights: dict | None = None) -> pd.DataFrame
 
 
 def market_context(market: pd.DataFrame, panel: pd.DataFrame) -> pd.DataFrame:
-    """Pangsa Indonesia di pasar partner & pertumbuhan permintaan partner."""
     m = market[market.trade_flow == "Export"]
     if m.empty:
         return pd.DataFrame(index=panel.index, columns=["pangsa_pasar", "cagr_permintaan"], dtype=float)
@@ -77,7 +72,6 @@ def market_context(market: pd.DataFrame, panel: pd.DataFrame) -> pd.DataFrame:
 
 
 def cluster(scored: pd.DataFrame, seed: int = 42):
-    """K-Means pada kandidat. k dipilih lewat silhouette; stabilitas diuji dengan bootstrap."""
     cols = ["log_nilai", "cagr", "konsistensi", "volatilitas", "pangsa_pasar", "cagr_permintaan"]
     d = scored.copy()
     d["log_nilai"] = np.log10(d.nilai_rata2)
@@ -121,7 +115,6 @@ def cluster(scored: pd.DataFrame, seed: int = 42):
     return d[["cluster", "nama_cluster"]], profile.reset_index(), trials, info
 
 
-# ---------- Uji konsistensi ----------
 def compare(base: pd.DataFrame, new: pd.DataFrame, name: str) -> dict:
     common = base.index.intersection(new.index)
     rho = base.loc[common, "skor"].rank().corr(new.loc[common, "skor"].rank())
@@ -158,7 +151,6 @@ def scenarios(panel: pd.DataFrame, base: pd.DataFrame, target_rank: int = 15):
     for k in config.WEIGHTS:
         add(f"3. Tanpa indikator {k}", score(panel, {a: b for a, b in config.WEIGHTS.items() if a != k}))
 
-    # Sweep skenario 2: gandakan tiap kandidat di luar Top-5 satu per satu
     entered = 0
     others = base.index[5:]
     feats = features(panel)
@@ -166,14 +158,13 @@ def scenarios(panel: pd.DataFrame, base: pd.DataFrame, target_rank: int = 15):
         f = feats.copy()
         row = panel.loc[[idx]].copy()
         row[last] *= 2
-        f.loc[[idx]] = features(row)   # hanya baris yang berubah yang dihitung ulang
+        f.loc[[idx]] = features(row)   
         entered += idx in score_features(f).index[:5]
     detail.update(sweep_diuji=len(others), sweep_masuk_top5=int(entered))
     return pd.DataFrame(rows), pd.DataFrame(tops), detail
 
 
 def robustness(base: pd.DataFrame, n: int = 2000, seed: int = 7) -> pd.Series:
-    """Monte Carlo bobot: seberapa sering tiap kandidat masuk Top-5."""
     rng = np.random.default_rng(seed)
     w0 = np.array(list(config.WEIGHTS.values()))
     s = base[[f"s_{k}" for k in config.WEIGHTS]].to_numpy()
@@ -183,9 +174,7 @@ def robustness(base: pd.DataFrame, n: int = 2000, seed: int = 7) -> pd.Series:
     return pd.Series(freq, index=base.index, name="frekuensi_top5")
 
 
-# ---------- Rekomendasi & alasan ----------
 def add_confidence(scored: pd.DataFrame, panel: pd.DataFrame) -> pd.DataFrame:
-    """Tingkat keyakinan dari dua uji: tanpa tahun terakhir dan perubahan bobot."""
     d = scored.copy()
     old = score(panel.drop(columns=panel.columns[-1]))
     d["peringkat_tanpa_tahun_akhir"] = old.peringkat.reindex(d.index)
@@ -206,7 +195,6 @@ def usd(x) -> str:
 
 
 def reason(r, years) -> str:
-    """Alasan rekomendasi, seluruhnya diturunkan dari angka hasil hitung."""
     parts = [
         f"Peringkat {int(r['peringkat'])} dengan skor {r['skor']:.1f}/100.",
         f"Nilai ekspor {years[-1]}: {usd(r['nilai_terakhir'])}.",

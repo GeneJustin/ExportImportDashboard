@@ -1,5 +1,3 @@
-"""Asisten AI: (1) mesin berbasis aturan yang menjawab dari tabel hasil hitung,
-(2) opsional LLM yang hanya boleh memakai fakta dari (1); angkanya diverifikasi ulang."""
 import json
 import os
 import re
@@ -114,7 +112,6 @@ def answer(question: str, d: Data) -> str:
     return HELP
 
 
-# ---------- LLM opsional ----------
 def llm_available() -> bool:
     return bool(os.getenv("LLM_API_KEY") and os.getenv("LLM_MODEL"))
 
@@ -123,7 +120,7 @@ def _numbers(text: str) -> list[float]:
     out = []
     for tok in re.findall(r"\d[\d.,]*", text):
         tok = tok.rstrip(".,")
-        if re.fullmatch(r"\d{1,3}(\.\d{3})+(,\d+)?", tok):      # format Indonesia
+        if re.fullmatch(r"\d{1,3}(\.\d{3})+(,\d+)?", tok): 
             tok = tok.replace(".", "").replace(",", ".")
         elif re.fullmatch(r"\d+,\d{1,2}", tok):
             tok = tok.replace(",", ".")
@@ -137,15 +134,12 @@ def _numbers(text: str) -> list[float]:
 
 
 def unverified_numbers(reply: str, facts: str) -> list[float]:
-    """Angka pada jawaban LLM yang tidak ada di fakta (toleransi pembulatan 0,5%).
-    Keterbatasan: tidak mendeteksi angka benar yang ditempelkan ke produk yang salah."""
     known = _numbers(facts)
     return [x for x in _numbers(reply)
             if x > 10 and not any(abs(x - k) <= max(abs(k) * 0.005, 0.05) for k in known)]
 
 
 def ask_llm(question: str, facts: str) -> str:
-    """API kompatibel OpenAI (OpenAI, Gemini, Groq, OpenRouter, Ollama, Anthropic)."""
     base = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
     system = ("Anda asisten analisis perdagangan. Jawab dalam bahasa Indonesia, HANYA berdasarkan FAKTA. "
               "Jangan menghitung atau menambah angka baru. Jika fakta tidak cukup, katakan tidak tahu.")

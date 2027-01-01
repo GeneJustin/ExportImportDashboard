@@ -1,4 +1,3 @@
-"""Skema database dan upsert idempoten (SQLite atau PostgreSQL)."""
 from sqlalchemy import (Column, DateTime, Float, Integer, MetaData, String, Table,
                         create_engine)
 from . import config
@@ -18,15 +17,14 @@ trade_data = Table(
     Column("retrieved_at", DateTime(timezone=True), nullable=False),
 )
 
-# Konteks pasar (hanya tersedia pada file Trade Map), USD
 market_data = Table(
     "market_data", meta,
     Column("partner", String(60), primary_key=True),
     Column("hs_code", String(6), primary_key=True),
     Column("year", Integer, primary_key=True),
     Column("trade_flow", String(6), primary_key=True),
-    Column("partner_world_value", Float),      # impor/ekspor partner dari/ke dunia
-    Column("indonesia_world_value", Float),    # ekspor/impor Indonesia ke/dari dunia
+    Column("partner_world_value", Float),      
+    Column("indonesia_world_value", Float),    
 )
 
 acquisition_log = Table(
@@ -38,7 +36,7 @@ acquisition_log = Table(
     Column("year", Integer),
     Column("trade_flow", String(6)),
     Column("hs_codes", String(2000)),
-    Column("status", String(10)),              # SUCCESS / PARTIAL / EMPTY / FAILED
+    Column("status", String(10)),              
     Column("rows_saved", Integer),
     Column("attempts", Integer),
     Column("message", String(2000)),

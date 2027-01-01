@@ -1,12 +1,3 @@
-"""Akuisisi data UN Comtrade lewat API resmi (tanpa fitur download).
-
-  python -m src.acquire_comtrade                 # ambil yang belum berhasil
-  python -m src.acquire_comtrade --force         # ambil ulang semuanya
-  python -m src.acquire_comtrade --partners China Japan --years 2024 2025
-
-Tanpa kunci : endpoint preview publik (maks. 500 baris/permintaan), daftar HS di data/hs_codes.csv
-Dengan kunci: set COMTRADE_API_KEY -> seluruh komoditas HS 4 digit (AG4)
-"""
 import argparse
 import csv
 import logging
@@ -45,7 +36,6 @@ def load_codes() -> dict[str, str]:
 
 
 def request_json(session, url, params, headers, max_retries=4, sleep=time.sleep):
-    """GET dengan retry + exponential backoff. Return (json, jumlah_percobaan)."""
     for attempt in range(1, max_retries + 1):
         try:
             r = session.get(url, params=params, headers=headers, timeout=60)
@@ -66,7 +56,6 @@ def request_json(session, url, params, headers, max_retries=4, sleep=time.sleep)
 
 
 def done_chunks(engine) -> set:
-    """Potongan yang status TERAKHIR-nya berhasil. EMPTY/FAILED akan dicoba lagi."""
     t = db.acquisition_log
     with engine.connect() as con:
         rows = con.execute(select(t.c.partner, t.c.year, t.c.trade_flow, t.c.hs_codes, t.c.status)

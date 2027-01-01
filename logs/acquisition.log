@@ -1,0 +1,166 @@
+2026-12-31 18:07:12,857 INFO run 285385a10395 mulai (preview publik)
+2026-12-31 18:07:17,161 INFO China 2020 Export -> PARTIAL (39 baris) tanpa data untuk HS: 7501
+2026-12-31 18:07:26,284 INFO China 2020 Import -> PARTIAL (37 baris) tanpa data untuk HS: 1513,7112,7501
+2026-12-31 18:07:32,215 INFO China 2021 Export -> SUCCESS (40 baris) 
+2026-12-31 18:07:38,289 INFO China 2021 Import -> PARTIAL (36 baris) tanpa data untuk HS: 1513,2702,4702,7112
+2026-12-31 18:07:42,916 INFO China 2022 Export -> SUCCESS (40 baris) 
+2026-12-31 18:07:50,630 INFO China 2022 Import -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7112
+2026-12-31 18:08:00,725 INFO China 2023 Export -> SUCCESS (40 baris) 
+2026-12-31 18:08:07,849 INFO China 2023 Import -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2026-12-31 18:08:19,140 INFO China 2024 Export -> SUCCESS (40 baris) 
+2026-12-31 18:08:22,711 INFO China 2024 Import -> SUCCESS (40 baris) 
+2026-12-31 18:08:29,819 INFO China 2025 Export -> PARTIAL (39 baris) tanpa data untuk HS: 7112
+2026-12-31 18:08:40,497 INFO China 2025 Import -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2026-12-31 18:08:45,268 INFO Japan 2020 Export -> PARTIAL (37 baris) tanpa data untuk HS: 2702,4702,7202
+2026-12-31 18:08:55,934 INFO Japan 2020 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2306,2702,4702,7501
+2026-12-31 18:09:03,054 INFO Japan 2021 Export -> PARTIAL (36 baris) tanpa data untuk HS: 2702,4702,7202,7219
+2026-12-31 18:09:16,127 INFO Japan 2021 Import -> PARTIAL (36 baris) tanpa data untuk HS: 1513,2306,2702,7501
+2026-12-31 18:09:19,699 INFO Japan 2022 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2026-12-31 18:09:32,782 INFO Japan 2022 Import -> PARTIAL (35 baris) tanpa data untuk HS: 1511,2306,4702,7112,7501
+2026-12-31 18:09:38,680 INFO Japan 2023 Export -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7202
+2026-12-31 18:09:45,207 INFO Japan 2023 Import -> PARTIAL (37 baris) tanpa data untuk HS: 2306,2702,4702
+2026-12-31 18:09:51,149 INFO Japan 2024 Export -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7218
+2026-12-31 18:09:54,719 INFO Japan 2024 Import -> PARTIAL (36 baris) tanpa data untuk HS: 1511,2306,4702,7501
+2026-12-31 18:09:58,875 INFO Japan 2025 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2026-12-31 18:10:03,046 INFO Japan 2025 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2306,2702,4702,7112
+2026-12-31 18:10:06,574 INFO India 2020 Export -> PARTIAL (35 baris) tanpa data untuk HS: 1605,2702,2711,7218,7501
+2026-12-31 18:10:13,140 INFO India 2020 Import -> PARTIAL (33 baris) tanpa data untuk HS: 1517,2702,2711,4001,4702,7501,8001
+2026-12-31 18:10:22,689 INFO India 2021 Export -> PARTIAL (35 baris) tanpa data untuk HS: 1605,2711,4702,7218,7501
+2026-12-31 18:10:31,629 INFO India 2021 Import -> PARTIAL (31 baris) tanpa data untuk HS: 0306,1513,2603,2711,4702,4703,7112,7501,8001
+2026-12-31 18:10:37,479 INFO India 2022 Export -> PARTIAL (36 baris) tanpa data untuk HS: 1605,2711,4702,7501
+2026-12-31 18:10:46,546 INFO India 2022 Import -> PARTIAL (30 baris) tanpa data untuk HS: 0306,1605,2702,2711,4001,4702,4703,7112,7501,8001
+2026-12-31 18:10:50,522 INFO India 2023 Export -> PARTIAL (37 baris) tanpa data untuk HS: 2711,4702,7112
+2026-12-31 18:10:53,096 INFO India 2023 Import -> PARTIAL (30 baris) tanpa data untuk HS: 0306,1517,1605,2711,4412,4702,4703,7112,7501,8001
+2026-12-31 18:10:58,934 INFO India 2024 Export -> PARTIAL (36 baris) tanpa data untuk HS: 1605,2711,4702,7112
+2026-12-31 18:11:10,714 INFO India 2024 Import -> PARTIAL (36 baris) tanpa data untuk HS: 0306,2711,7112,7501
+2026-12-31 18:11:15,575 INFO India 2025 Export -> PARTIAL (37 baris) tanpa data untuk HS: 1605,2711,7112
+2026-12-31 18:11:20,801 INFO India 2025 Import -> PARTIAL (33 baris) tanpa data untuk HS: 0306,2603,2711,4702,4703,7112,7501
+2026-12-31 18:11:27,338 INFO United States 2020 Export -> PARTIAL (32 baris) tanpa data untuk HS: 2603,2702,2711,2814,4702,4703,7202,7501
+2026-12-31 18:11:33,358 INFO United States 2020 Import -> PARTIAL (39 baris) tanpa data untuk HS: 2306
+2026-12-31 18:11:38,081 INFO United States 2021 Export -> PARTIAL (34 baris) tanpa data untuk HS: 2603,2702,2814,4702,4703,7501
+2026-12-31 18:11:44,212 INFO United States 2021 Import -> SUCCESS (40 baris) 
+2026-12-31 18:11:51,792 INFO United States 2022 Export -> PARTIAL (35 baris) tanpa data untuk HS: 2603,2702,4702,4703,7501
+2026-12-31 18:11:57,049 INFO United States 2022 Import -> PARTIAL (39 baris) tanpa data untuk HS: 7112
+2026-12-31 18:12:01,880 INFO United States 2023 Export -> PARTIAL (31 baris) tanpa data untuk HS: 2603,2701,2702,2711,2814,4702,4703,7202,7501
+2026-12-31 18:12:05,562 INFO United States 2023 Import -> PARTIAL (39 baris) tanpa data untuk HS: 7501
+2026-12-31 18:12:09,485 INFO United States 2024 Export -> PARTIAL (34 baris) tanpa data untuk HS: 2701,2702,2711,4702,7202,7501
+2026-12-31 18:12:15,043 INFO United States 2024 Import -> PARTIAL (38 baris) tanpa data untuk HS: 2702,7501
+2026-12-31 18:12:19,155 INFO United States 2025 Export -> PARTIAL (33 baris) tanpa data untuk HS: 2306,2603,2701,2702,4702,7202,7501
+2026-12-31 18:12:22,811 INFO United States 2025 Import -> PARTIAL (38 baris) tanpa data untuk HS: 2702,7501
+2026-12-31 18:12:27,895 INFO South Korea 2020 Export -> PARTIAL (37 baris) tanpa data untuk HS: 2702,4702,7501
+2026-12-31 18:12:32,069 INFO South Korea 2020 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2306,2702,7112,7501
+2026-12-31 18:12:38,177 INFO South Korea 2021 Export -> PARTIAL (36 baris) tanpa data untuk HS: 2702,4702,7112,7501
+2026-12-31 18:12:44,108 INFO South Korea 2021 Import -> PARTIAL (35 baris) tanpa data untuk HS: 1511,2306,2702,7112,7501
+2026-12-31 18:12:49,285 INFO South Korea 2022 Export -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7112
+2026-12-31 18:12:53,528 INFO South Korea 2022 Import -> PARTIAL (34 baris) tanpa data untuk HS: 1511,1517,2306,2702,4703,7501
+2026-12-31 18:12:57,093 INFO South Korea 2023 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2026-12-31 18:13:01,255 INFO South Korea 2023 Import -> PARTIAL (37 baris) tanpa data untuk HS: 2702,4703,7501
+2026-12-31 18:13:08,275 INFO South Korea 2024 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2026-12-31 18:13:11,984 INFO South Korea 2024 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2702,4702,7112,7501
+2026-12-31 18:13:26,195 INFO South Korea 2025 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2026-12-31 18:13:30,888 INFO South Korea 2025 Import -> PARTIAL (33 baris) tanpa data untuk HS: 2306,2701,2702,4001,4702,7112,8001
+2026-12-31 18:13:32,389 INFO run 285385a10395 selesai: {'SUCCESS': 6, 'PARTIAL': 54, 'EMPTY': 0, 'FAILED': 0, 'SKIPPED': 0}
+2027-01-02 01:34:26,409 INFO run 7b71c903ee5a mulai (preview publik)
+2027-01-02 01:34:29,405 INFO China 2020 Export -> PARTIAL (39 baris) tanpa data untuk HS: 7501
+2027-01-02 01:34:31,162 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:34:34,263 INFO China 2020 Import -> PARTIAL (37 baris) tanpa data untuk HS: 1513,7112,7501
+2027-01-02 01:34:36,277 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:34:39,606 INFO China 2021 Export -> SUCCESS (40 baris) 
+2027-01-02 01:34:41,290 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:34:53,002 INFO China 2021 Import -> PARTIAL (36 baris) tanpa data untuk HS: 1513,2702,4702,7112
+2027-01-02 01:34:55,757 INFO China 2022 Export -> SUCCESS (40 baris) 
+2027-01-02 01:34:57,494 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:01,826 INFO China 2022 Import -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7112
+2027-01-02 01:35:04,786 INFO China 2023 Export -> SUCCESS (40 baris) 
+2027-01-02 01:35:06,485 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:09,859 INFO China 2023 Import -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2027-01-02 01:35:11,550 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:17,575 INFO China 2024 Export -> SUCCESS (40 baris) 
+2027-01-02 01:35:20,463 INFO China 2024 Import -> SUCCESS (40 baris) 
+2027-01-02 01:35:22,244 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:25,932 INFO China 2025 Export -> PARTIAL (39 baris) tanpa data untuk HS: 7112
+2027-01-02 01:35:28,498 INFO China 2025 Import -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2027-01-02 01:35:30,250 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:33,380 INFO Japan 2020 Export -> PARTIAL (37 baris) tanpa data untuk HS: 2702,4702,7202
+2027-01-02 01:35:35,071 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:44,644 INFO Japan 2020 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2306,2702,4702,7501
+2027-01-02 01:35:47,308 INFO Japan 2021 Export -> PARTIAL (36 baris) tanpa data untuk HS: 2702,4702,7202,7219
+2027-01-02 01:35:48,995 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:52,133 INFO Japan 2021 Import -> PARTIAL (36 baris) tanpa data untuk HS: 1513,2306,2702,7501
+2027-01-02 01:35:53,872 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:35:57,923 INFO Japan 2022 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2027-01-02 01:36:00,741 INFO Japan 2022 Import -> PARTIAL (35 baris) tanpa data untuk HS: 1511,2306,4702,7112,7501
+2027-01-02 01:36:02,444 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:36:06,057 INFO Japan 2023 Export -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7202
+2027-01-02 01:36:08,861 INFO Japan 2023 Import -> PARTIAL (37 baris) tanpa data untuk HS: 2306,2702,4702
+2027-01-02 01:36:10,592 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:36:14,297 INFO Japan 2024 Export -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7218
+2027-01-02 01:36:17,839 INFO Japan 2024 Import -> PARTIAL (36 baris) tanpa data untuk HS: 1511,2306,4702,7501
+2027-01-02 01:36:29,416 INFO Japan 2025 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2027-01-02 01:36:31,867 INFO Japan 2025 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2306,2702,4702,7112
+2027-01-02 01:36:33,812 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:36:39,795 INFO India 2020 Export -> PARTIAL (35 baris) tanpa data untuk HS: 1605,2702,2711,7218,7501
+2027-01-02 01:36:41,987 INFO India 2020 Import -> PARTIAL (33 baris) tanpa data untuk HS: 1517,2702,2711,4001,4702,7501,8001
+2027-01-02 01:36:43,683 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:36:46,684 INFO India 2021 Export -> PARTIAL (35 baris) tanpa data untuk HS: 1605,2711,4702,7218,7501
+2027-01-02 01:36:48,366 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:36:51,202 INFO India 2021 Import -> PARTIAL (31 baris) tanpa data untuk HS: 0306,1513,2603,2711,4702,4703,7112,7501,8001
+2027-01-02 01:36:52,884 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:36:55,666 INFO India 2022 Export -> PARTIAL (36 baris) tanpa data untuk HS: 1605,2711,4702,7501
+2027-01-02 01:36:57,352 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:05,933 INFO India 2022 Import -> PARTIAL (30 baris) tanpa data untuk HS: 0306,1605,2702,2711,4001,4702,4703,7112,7501,8001
+2027-01-02 01:37:11,856 INFO India 2023 Export -> PARTIAL (37 baris) tanpa data untuk HS: 2711,4702,7112
+2027-01-02 01:37:14,339 INFO India 2023 Import -> PARTIAL (30 baris) tanpa data untuk HS: 0306,1517,1605,2711,4412,4702,4703,7112,7501,8001
+2027-01-02 01:37:16,020 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:18,873 INFO India 2024 Export -> PARTIAL (36 baris) tanpa data untuk HS: 1605,2711,4702,7112
+2027-01-02 01:37:20,553 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:23,350 INFO India 2024 Import -> PARTIAL (36 baris) tanpa data untuk HS: 0306,2711,7112,7501
+2027-01-02 01:37:25,152 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:28,200 INFO India 2025 Export -> PARTIAL (37 baris) tanpa data untuk HS: 1605,2711,7112
+2027-01-02 01:37:29,883 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:32,868 INFO India 2025 Import -> PARTIAL (33 baris) tanpa data untuk HS: 0306,2603,2711,4702,4703,7112,7501
+2027-01-02 01:37:34,549 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:43,948 INFO United States 2020 Export -> PARTIAL (32 baris) tanpa data untuk HS: 2603,2702,2711,2814,4702,4703,7202,7501
+2027-01-02 01:37:46,382 INFO United States 2020 Import -> PARTIAL (39 baris) tanpa data untuk HS: 2306
+2027-01-02 01:37:48,063 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:51,205 INFO United States 2021 Export -> PARTIAL (34 baris) tanpa data untuk HS: 2603,2702,2814,4702,4703,7501
+2027-01-02 01:37:52,885 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:37:55,960 INFO United States 2021 Import -> SUCCESS (40 baris) 
+2027-01-02 01:37:57,640 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:07,656 INFO United States 2022 Export -> PARTIAL (35 baris) tanpa data untuk HS: 2603,2702,4702,4703,7501
+2027-01-02 01:38:10,656 INFO United States 2022 Import -> PARTIAL (39 baris) tanpa data untuk HS: 7112
+2027-01-02 01:38:13,601 INFO United States 2023 Export -> PARTIAL (31 baris) tanpa data untuk HS: 2603,2701,2702,2711,2814,4702,4703,7202,7501
+2027-01-02 01:38:16,981 INFO United States 2023 Import -> PARTIAL (39 baris) tanpa data untuk HS: 7501
+2027-01-02 01:38:18,689 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:21,554 INFO United States 2024 Export -> PARTIAL (34 baris) tanpa data untuk HS: 2701,2702,2711,4702,7202,7501
+2027-01-02 01:38:23,736 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:26,848 INFO United States 2024 Import -> PARTIAL (38 baris) tanpa data untuk HS: 2702,7501
+2027-01-02 01:38:28,644 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:31,658 INFO United States 2025 Export -> PARTIAL (33 baris) tanpa data untuk HS: 2306,2603,2701,2702,4702,7202,7501
+2027-01-02 01:38:33,351 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:36,478 INFO United States 2025 Import -> PARTIAL (38 baris) tanpa data untuk HS: 2702,7501
+2027-01-02 01:38:38,164 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:41,529 INFO South Korea 2020 Export -> PARTIAL (37 baris) tanpa data untuk HS: 2702,4702,7501
+2027-01-02 01:38:43,261 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:46,175 INFO South Korea 2020 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2306,2702,7112,7501
+2027-01-02 01:38:47,855 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:51,099 INFO South Korea 2021 Export -> PARTIAL (36 baris) tanpa data untuk HS: 2702,4702,7112,7501
+2027-01-02 01:38:52,780 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:38:55,809 INFO South Korea 2021 Import -> PARTIAL (35 baris) tanpa data untuk HS: 1511,2306,2702,7112,7501
+2027-01-02 01:38:57,491 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:00,341 INFO South Korea 2022 Export -> PARTIAL (38 baris) tanpa data untuk HS: 4702,7112
+2027-01-02 01:39:02,023 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:04,819 INFO South Korea 2022 Import -> PARTIAL (34 baris) tanpa data untuk HS: 1511,1517,2306,2702,4703,7501
+2027-01-02 01:39:06,508 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:09,497 INFO South Korea 2023 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2027-01-02 01:39:11,178 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:14,344 INFO South Korea 2023 Import -> PARTIAL (37 baris) tanpa data untuk HS: 2702,4703,7501
+2027-01-02 01:39:16,023 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:19,253 INFO South Korea 2024 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2027-01-02 01:39:20,936 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:23,879 INFO South Korea 2024 Import -> PARTIAL (36 baris) tanpa data untuk HS: 2702,4702,7112,7501
+2027-01-02 01:39:25,563 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:28,389 INFO South Korea 2025 Export -> PARTIAL (39 baris) tanpa data untuk HS: 4702
+2027-01-02 01:39:30,070 WARNING percobaan 1 gagal (HTTP 429); tunggu 2s
+2027-01-02 01:39:32,968 INFO South Korea 2025 Import -> PARTIAL (33 baris) tanpa data untuk HS: 2306,2701,2702,4001,4702,7112,8001
+2027-01-02 01:39:34,469 INFO run 7b71c903ee5a selesai: {'SUCCESS': 6, 'PARTIAL': 54, 'EMPTY': 0, 'FAILED': 0, 'SKIPPED': 0}

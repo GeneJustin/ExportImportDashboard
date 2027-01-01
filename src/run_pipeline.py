@@ -1,8 +1,3 @@
-"""Baca database -> hitung indikator, ML, skenario -> data/processed/*.csv dan tabel hasil_*.
-
-  python -m src.run_pipeline                 # pilih sumber otomatis
-  DATA_SOURCE=trademap|comtrade python -m src.run_pipeline
-"""
 import json
 import os
 from datetime import datetime, timezone
@@ -13,14 +8,23 @@ from sqlalchemy import select
 from . import analysis, config, db
 
 
+
 def pick_source(trade: pd.DataFrame) -> str:
     want = os.getenv("DATA_SOURCE", "auto").lower()
+
     if want == "trademap":
         return config.SOURCE_TM
+
     if want == "comtrade":
         return config.SOURCE_API
+
     api = trade[(trade.source == config.SOURCE_API) & (trade.trade_flow == "Export")]
-    ok = api.partner.nunique() == len(config.PARTNERS) and api.year.nunique() >= 4
+
+    required_years = set(config.YEARS)
+    available_years = set(api.year.dropna().astype(int).unique())
+
+    ok = (set(config.PARTNERS).issubset(set(api.partner.unique())) and required_years.issubset(available_years))
+
     return config.SOURCE_API if ok else config.SOURCE_TM
 
 
@@ -39,7 +43,7 @@ def main(engine=None, out=None):
     if trade.empty:
         raise SystemExit(f"Tidak ada data dari sumber: {source}")
     if source == config.SOURCE_API:
-        market = market.iloc[0:0]   # konteks pasar hanya ada di file Trade Map
+        market = market.iloc[0:0] 
 
     panel = analysis.export_panel(trade)
     scored = analysis.score(panel)

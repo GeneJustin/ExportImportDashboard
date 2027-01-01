@@ -1,5 +1,3 @@
--- Skema PostgreSQL (dibuat otomatis oleh src/db.py)
-
 CREATE TABLE acquisition_log (
 	id SERIAL NOT NULL, 
 	run_id VARCHAR(40), 
